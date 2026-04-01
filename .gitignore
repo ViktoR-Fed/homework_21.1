@@ -213,3 +213,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+.vscode/
+
+
+# Database
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
