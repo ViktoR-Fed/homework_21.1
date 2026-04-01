@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Мой магазин</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Стили для левого меню */
+        .sidebar {
+            background-color: #000000;
+            min-height: 100vh;
+            padding: 20px 0;
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 250px;
+            z-index: 100;
+        }
+
+        .sidebar .nav-link {
+            color: #ffffff;
+            padding: 12px 20px;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar .nav-link:hover {
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+        .sidebar .nav-link.active {
+            background-color: #007bff;
+            color: #ffffff;
+        }
+
+        .sidebar-brand {
+            color: #ffffff;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 1px solid #333;
+            margin-bottom: 20px;
+        }
+
+        /* Основной контент */
+        .main-content {
+            margin-left: 250px;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .content-center {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Стили для формы с серым фоном */
+        .form-container {
+            background-color: #f0f0f0;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                min-height: auto;
+                position: relative;
+            }
+            .main-content {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Левое меню навигации -->
+    <div class="sidebar">
+        <div class="sidebar-brand">
+            Меню
+        </div>
+        <ul class="nav flex-column">
+            <li class="nav-item">
+                <a class="nav-link" href="/">Главная</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/catalog">Категория</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/catalog">Каталог</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/orders">Заказы</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="/contacts">Контакты</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="main-content">
+        <div class="content-center">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-container">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Имя</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Сообщение</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h2>Наши контакты</h2>
+                    <div class="card">
+                        <div class="card-body">
+                            <p><strong>Адрес:</strong> г. Москва, ул. Примерная, д. 123</p>
+                            <p><strong>Телефон:</strong> +7 (123) 456-78-90</p>
+                            <p><strong>Email:</strong> info@myshop.ru</p>
+                            <p><strong>Режим работы:</strong> Пн-Пт с 10:00 до 20:00</p>
+                            <hr>
+                            <h5>Мы в соцсетях</h5>
+                            <a href="#" class="btn btn-outline-primary me-2 mt-2">Telegram</a>
+                            <a href="#" class="btn btn-outline-primary me-2 mt-2">VK</a>
+                            <a href="#" class="btn btn-outline-primary mt-2">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Выпадающее меню пользователя -->
+    <div class="dropdown position-fixed bottom-0 start-0 mb-3 ms-3" style="z-index: 1000; left: 260px;">
+        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+            Пользователь
+        </button>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Профиль</a></li>
+            <li><a class="dropdown-item" href="#">Выход</a></li>
+        </ul>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js">
+</script>
+</body>
+</html>
